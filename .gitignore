@@ -1,0 +1,8 @@
+# Ejecutable final
+memory_sentinel
+
+# Archivos de notas privados
+roadmap.txt
+
+# Archivos temporales u objetos de compilación (si usaras más adelante)
+*.o
